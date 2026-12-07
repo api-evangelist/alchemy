@@ -72,7 +72,7 @@ Alchemy is a Web3 developer platform offering blockchain JSON-RPC, Data APIs (NF
 
 Everything profiled for Alchemy is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/alchemy/](https://apis.io/providers/alchemy/)** — or go straight to one of the APIs or properties below.
 
-### APIs (12)
+### APIs (15)
 
 - [Alchemy Node API (JSON-RPC)](https://apis.io/apis/alchemy/node-rpc/) — Multi-chain JSON-RPC over HTTPS and WebSockets covering standard eth_*, solana, and other chain methods, plus Alchemy-enhanced subscriptions…
 - [Alchemy NFT API](https://apis.io/apis/alchemy/nft-api/) — REST endpoints for NFT ownership, metadata, floor price, sales, contract metadata, and transfers across EVM chains and Solana.
@@ -86,28 +86,26 @@ Everything profiled for Alchemy is published on APIs.io rather than in this repo
 - [Alchemy Policies API](https://apis.io/apis/alchemy/alchemy-policies-api/) — Create and manage gas sponsorship policies.
 - [Alchemy Token Balances API](https://apis.io/apis/alchemy/alchemy-token-balances-api/) — Retrieve ERC-20 token balances for wallet addresses.
 - [Alchemy Token Metadata API](https://apis.io/apis/alchemy/alchemy-token-metadata-api/) — Retrieve metadata for ERC-20 tokens.
+- [Alchemy Content API](https://apis.io/apis/alchemy/alchemy-content-api/) — Markdown twins and machine-readable indexes of the site's content.
+- [Alchemy Faucets API](https://apis.io/apis/alchemy/alchemy-faucets-api/) — Testnet faucet: request funds and follow the resulting transaction.
+- [Alchemy Site API](https://apis.io/apis/alchemy/alchemy-site-api/) — Endpoints backing the website itself.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### AsyncAPI (1)
+#### AsyncAPI (2)
 
 Event-driven and webhook contracts.
 
 - [Alchemy WebSocket Subscription API](https://apis.io/asyncapis/alchemy/alchemy-asyncapi/)
+- [Alchemy Webhooks](https://apis.io/asyncapis/alchemy/alchemy-webhooks/)
 
 #### Event channels (1)
 
 Individual events and webhooks the provider emits.
 
 - [/](https://apis.io/channels/alchemy/untitled/)
-
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/alchemy/](https://apis.io/graphqls/alchemy/alchemy-graphql/)
 
 #### MCP servers (1)
 
@@ -121,25 +119,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Alchemy Agentic Access](https://apis.io/agentic-access/alchemy/alchemy-agentic-access/)
 
-#### JSON Schema (15)
+#### JSON Schema (28)
 
 The data models the API reads and writes.
 
+- [Asset Transfers Response](https://apis.io/schemas/alchemy/alchemy-asset-transfers-response/)
+- [Create Policy Request](https://apis.io/schemas/alchemy/alchemy-create-policy-request/)
+- [FaucetSendRequest](https://apis.io/schemas/alchemy/alchemy-faucet-send-request/)
+- [FaucetSendSuccess](https://apis.io/schemas/alchemy/alchemy-faucet-send-success/)
+- [FaucetTransactionStatus](https://apis.io/schemas/alchemy/alchemy-faucet-transaction-status/)
 - [Create Policy Request](https://apis.io/schemas/alchemy/alchemy-gas-manager-api-create-policy-request/)
 - [Gas Manager Policy](https://apis.io/schemas/alchemy/alchemy-gas-manager-api-policy/)
 - [Policy List Response](https://apis.io/schemas/alchemy/alchemy-gas-manager-api-policy-list-response/)
 - [Sponsor User Operation Request](https://apis.io/schemas/alchemy/alchemy-gas-manager-api-sponsor-user-operation-request/)
 - [Sponsor User Operation Response](https://apis.io/schemas/alchemy/alchemy-gas-manager-api-sponsor-user-operation-response/)
 - [Sponsor User Operation Result](https://apis.io/schemas/alchemy/alchemy-gas-manager-api-sponsor-user-operation-result/)
+- [JSON-RPC Request](https://apis.io/schemas/alchemy/alchemy-json-rpc-request/)
+- [Gas Manager Policy](https://apis.io/schemas/alchemy/alchemy-policy/)
+- [Policy List Response](https://apis.io/schemas/alchemy/alchemy-policy-list-response/)
+- [SearchGroup](https://apis.io/schemas/alchemy/alchemy-search-group/)
+- [Sponsor User Operation Request](https://apis.io/schemas/alchemy/alchemy-sponsor-user-operation-request/)
+- [Sponsor User Operation Response](https://apis.io/schemas/alchemy/alchemy-sponsor-user-operation-response/)
 - [Token Balance](https://apis.io/schemas/alchemy/alchemy-token-api-token-balance/)
 - [Token Balances Response](https://apis.io/schemas/alchemy/alchemy-token-api-token-balances-response/)
 - [Token Balances Result](https://apis.io/schemas/alchemy/alchemy-token-api-token-balances-result/)
 - [Token Metadata](https://apis.io/schemas/alchemy/alchemy-token-api-token-metadata/)
 - [Token Metadata Response](https://apis.io/schemas/alchemy/alchemy-token-api-token-metadata-response/)
+- [Token Balances Response](https://apis.io/schemas/alchemy/alchemy-token-balances-response/)
+- [Token Metadata Response](https://apis.io/schemas/alchemy/alchemy-token-metadata-response/)
 - [Asset Transfer](https://apis.io/schemas/alchemy/alchemy-transfers-api-asset-transfer/)
-- [Asset Transfers Response](https://apis.io/schemas/alchemy/alchemy-transfers-api-asset-transfers-response/)
-- [Asset Transfers Result](https://apis.io/schemas/alchemy/alchemy-transfers-api-asset-transfers-result/)
-- [Transfer Metadata](https://apis.io/schemas/alchemy/alchemy-transfers-api-transfer-metadata/)
+- …and 3 more published on APIs.io
 
 #### JSON Structure (15)
 
@@ -161,10 +170,11 @@ Data models expressed in JSON Structure.
 - [Alchemy Transfers Api Asset Transfers Result Structure](https://apis.io/json-structure/alchemy/alchemy-transfers-api-asset-transfers-result-structure/)
 - [Alchemy Transfers Api Transfer Metadata Structure](https://apis.io/json-structure/alchemy/alchemy-transfers-api-transfer-metadata-structure/)
 
-#### JSON-LD (3)
+#### JSON-LD (4)
 
 Linked-data contexts for the provider's vocabulary.
 
+- [Alchemy Context](https://apis.io/jsonld/alchemy/alchemy-context/)
 - [Alchemy Gas Manager Api Context](https://apis.io/jsonld/alchemy/alchemy-gas-manager-api-context/)
 - [Alchemy Token Api Context](https://apis.io/jsonld/alchemy/alchemy-token-api-context/)
 - [Alchemy Transfers Api Context](https://apis.io/jsonld/alchemy/alchemy-transfers-api-context/)
@@ -207,12 +217,26 @@ Postman and Open Collection request collections.
 - [Alchemy Gas Manager Paymaster Token Metadata API](https://apis.io/collections/alchemy/open-alchemy-token-metadata-api/)
 - [Alchemy Gas Manager Paymaster Transfers API](https://apis.io/collections/alchemy/open-alchemy-transfers-api/)
 
-#### Governance rules (3)
+#### Overlays (8)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Alchemy Content Api Phrasing Overlay](https://apis.io/overlays/alchemy/alchemy-content-api-phrasing-overlay/)
+- [Alchemy Faucets Api Phrasing Overlay](https://apis.io/overlays/alchemy/alchemy-faucets-api-phrasing-overlay/)
+- [Alchemy Paymaster Api Phrasing Overlay](https://apis.io/overlays/alchemy/alchemy-paymaster-api-phrasing-overlay/)
+- [Alchemy Policies Api Phrasing Overlay](https://apis.io/overlays/alchemy/alchemy-policies-api-phrasing-overlay/)
+- [Alchemy Site Api Phrasing Overlay](https://apis.io/overlays/alchemy/alchemy-site-api-phrasing-overlay/)
+- [Alchemy Token Balances Api Phrasing Overlay](https://apis.io/overlays/alchemy/alchemy-token-balances-api-phrasing-overlay/)
+- [Alchemy Token Metadata Api Phrasing Overlay](https://apis.io/overlays/alchemy/alchemy-token-metadata-api-phrasing-overlay/)
+- [Alchemy Transfers Api Phrasing Overlay](https://apis.io/overlays/alchemy/alchemy-transfers-api-phrasing-overlay/)
+
+#### Governance rules (4)
 
 Spectral rulesets for the provider's contracts.
 
 - [Alchemy — asyncapi rules](https://apis.io/rules/alchemy/alchemy-asyncapi-spectral-rules/)
 - [Alchemy — jsonschema rules](https://apis.io/rules/alchemy/alchemy-jsonschema-spectral-rules/)
+- [Alchemy API Rules](https://apis.io/rules/alchemy/alchemy-rules/)
 - [Alchemy API Rules](https://apis.io/rules/alchemy/alchemy-spectral-rules/)
 
 #### Security (4)
@@ -246,10 +270,19 @@ What the API costs to run, by operation.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.alchemy.com/)
+- [Website](https://www.alchemy.com)
 - [Documentation](https://docs.alchemy.com/)
+- [Getting started](https://www.alchemy.com/docs/reference/trace-api-quickstart)
+- [API reference](https://www.alchemy.com/llms.txt)
+- [Pricing](https://www.alchemy.com/pricing)
+- [Support](https://support.alchemy.com/)
+- [Changelog](https://www.alchemy.com/docs/changelog)
 - [Blog](https://www.alchemy.com/blog)
+- [Security](https://www.alchemy.com/security)
+- [Compliance](https://www.alchemy.com/security)
+- [Terms of service](https://www.alchemy.com/docs/wallets/resources/terms)
 - [GitHub](https://github.com/alchemyplatform)
+- [Status](https://status.alchemy.com/)
 
 ## API Evangelist rating
 
